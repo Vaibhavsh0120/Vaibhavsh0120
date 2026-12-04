@@ -27,6 +27,13 @@
   </a>
 </p>
 
+  <h3>Featured Project</h3>
+  <p>
+    <strong><a href="https://github.com/Vaibhavsh0120/Expo-Go-Builds">Expo Go Builds</a></strong><br>
+    Find the Expo Go build that matches your project’s SDK, with community-built iOS packages and original Expo-signed Android APKs.<br>
+    <a href="https://expo-go-builds.vercel.app/">Find your SDK</a> · <a href="https://github.com/Vaibhavsh0120/Expo-Go-Builds/releases">Browse releases</a>
+  </p>
+
   <h3>🚀 Tech Stack</h3>
 
   <details>

@@ -29,6 +29,9 @@
 
   <h3>🚀 Tech Stack</h3>
 
+  <details>
+  <summary><b>Languages, web, backend, data &amp; deployment</b></summary>
+
   <table border="1">
     <tr>
       <th align="center" width="120">Languages</th>
@@ -51,7 +54,7 @@
         <a href="https://www.swift.org/"><img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="Swift"/></a><br>
         <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash"/></a>
         <a href="https://learn.microsoft.com/powershell/"><img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" alt="PowerShell"/></a><br>
-        <a href="https://www.postgresql.org/docs/current/tutorial-sql.html">SQL</a>
+        <a href="https://www.postgresql.org/docs/current/tutorial-sql.html"><img src="./assets/tech-stack/sql.svg" width="48" height="48" alt="SQL" title="SQL"/></a>
       </td>
       <td align="center" valign="top">
         <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"/></a>
@@ -62,18 +65,23 @@
         <a href="https://astro.build/"><img src="https://skillicons.dev/icons?i=astro" width="48" height="48" alt="Astro"/></a><br>
         <a href="https://sass-lang.com/"><img src="https://skillicons.dev/icons?i=sass" width="48" height="48" alt="Sass"/></a>
         <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite"/></a><br>
-        <a href="https://ui.shadcn.com/">shadcn/ui</a> · <a href="https://www.radix-ui.com/">Radix UI</a><br>
-        <a href="https://reactrouter.com/">React Router</a> · <a href="https://motion.dev/">Motion</a><br>
-        <a href="https://leafletjs.com/">Leaflet</a> · <a href="https://recharts.org/">Recharts</a>
+        <a href="https://ui.shadcn.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=shadcn&amp;theme=dark" width="48" height="48" alt="shadcn/ui" title="shadcn/ui"/></a>
+        <a href="https://www.radix-ui.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=radix&amp;theme=dark" width="48" height="48" alt="Radix UI" title="Radix UI"/></a><br>
+        <a href="https://reactrouter.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=reactrouter&amp;theme=dark" width="48" height="48" alt="React Router" title="React Router"/></a>
+        <a href="https://motion.dev/"><img src="./assets/tech-stack/motion.png" width="48" height="48" alt="Motion" title="Motion"/></a><br>
+        <a href="https://leafletjs.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=leaflet&amp;theme=dark" width="48" height="48" alt="Leaflet" title="Leaflet"/></a>
+        <a href="https://recharts.org/"><img src="./assets/tech-stack/recharts.svg" width="48" height="48" alt="Recharts" title="Recharts"/></a>
       </td>
       <td align="center" valign="top">
         <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js"/></a>
         <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django"/></a><br>
         <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask"/></a>
         <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI"/></a><br>
-        <a href="https://www.django-rest-framework.org/">Django REST Framework</a><br>
-        <a href="https://docs.pydantic.dev/">Pydantic</a> · <a href="https://www.uvicorn.org/">Uvicorn</a><br>
-        <a href="https://www.openapis.org/">OpenAPI</a> · <a href="https://pusher.com/channels/">Pusher</a>
+        <a href="https://www.django-rest-framework.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=djangorestframework&amp;theme=dark" width="48" height="48" alt="Django REST Framework" title="Django REST Framework"/></a>
+        <a href="https://docs.pydantic.dev/"><img src="https://go-skill-icons.vercel.app/api/icons?i=pydantic&amp;theme=dark" width="48" height="48" alt="Pydantic" title="Pydantic"/></a><br>
+        <a href="https://www.uvicorn.org/"><img src="./assets/tech-stack/uvicorn.svg" width="48" height="48" alt="Uvicorn" title="Uvicorn"/></a>
+        <a href="https://www.openapis.org/"><img src="./assets/tech-stack/openapi.svg" width="48" height="48" alt="OpenAPI" title="OpenAPI"/></a><br>
+        <a href="https://pusher.com/channels/"><img src="./assets/tech-stack/pusher.svg" width="48" height="48" alt="Pusher" title="Pusher"/></a>
       </td>
       <td align="center" valign="top">
         <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"/></a>
@@ -82,10 +90,12 @@
         <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite"/></a><br>
         <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"/></a>
         <a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis"/></a><br>
-        <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB"/></a><br>
-        <a href="https://firebase.google.com/docs/firestore">Cloud Firestore</a> · <a href="https://upstash.com/">Upstash</a><br>
-        <a href="https://cloudinary.com/">Cloudinary</a> · <a href="https://razorpay.com/">Razorpay</a><br>
-        <a href="https://www.brevo.com/">Brevo</a>
+        <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB"/></a>
+        <a href="https://firebase.google.com/docs/firestore"><img src="./assets/tech-stack/cloud-firestore.svg" width="48" height="48" alt="Cloud Firestore" title="Cloud Firestore"/></a><br>
+        <a href="https://upstash.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=upstash&amp;theme=dark" width="48" height="48" alt="Upstash" title="Upstash"/></a>
+        <a href="https://cloudinary.com/"><img src="./assets/tech-stack/cloudinary.svg" width="48" height="48" alt="Cloudinary" title="Cloudinary"/></a><br>
+        <a href="https://razorpay.com/"><img src="./assets/tech-stack/razorpay.svg" width="48" height="48" alt="Razorpay" title="Razorpay"/></a>
+        <a href="https://www.brevo.com/"><img src="./assets/tech-stack/brevo.svg" width="48" height="48" alt="Brevo" title="Brevo"/></a>
       </td>
       <td align="center" valign="top">
         <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/></a>
@@ -96,12 +106,19 @@
         <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel"/></a><br>
         <a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" alt="NGINX"/></a>
         <a href="https://gradle.org/"><img src="https://skillicons.dev/icons?i=gradle" width="48" height="48" alt="Gradle"/></a><br>
-        <a href="https://coolify.io/">Coolify</a> · <a href="https://www.oracle.com/cloud/">Oracle Cloud</a><br>
-        <a href="https://docs.pytest.org/">pytest</a> · <a href="https://docs.astral.sh/ruff/">Ruff</a><br>
-        <a href="https://eslint.org/">ESLint</a>
+        <a href="https://coolify.io/"><img src="./assets/tech-stack/coolify.svg" width="48" height="48" alt="Coolify" title="Coolify"/></a>
+        <a href="https://www.oracle.com/cloud/"><img src="https://go-skill-icons.vercel.app/api/icons?i=oracle&amp;theme=dark" width="48" height="48" alt="Oracle Cloud" title="Oracle Cloud"/></a><br>
+        <a href="https://docs.pytest.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=pytest&amp;theme=dark" width="48" height="48" alt="pytest" title="pytest"/></a>
+        <a href="https://docs.astral.sh/ruff/"><img src="./assets/tech-stack/ruff.svg" width="48" height="48" alt="Ruff" title="Ruff"/></a><br>
+        <a href="https://eslint.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=eslint&amp;theme=dark" width="48" height="48" alt="ESLint" title="ESLint"/></a>
       </td>
     </tr>
   </table>
+
+  </details>
+
+  <details>
+  <summary><b>Mobile, games, AI &amp; IoT</b></summary>
 
   <table border="1">
     <tr>
@@ -115,28 +132,46 @@
         <a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" width="48" height="48" alt="Unity"/></a>
         <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android Studio"/></a>
         <a href="https://developer.apple.com/xcode/"><img src="https://skillicons.dev/icons?i=apple" width="48" height="48" alt="Xcode"/></a><br>
-        <a href="https://reactnative.dev/">React Native</a> · <a href="https://expo.dev/">Expo</a> · <a href="https://capacitorjs.com/">Capacitor</a><br>
-        <a href="https://developer.android.com/jetpack">Android Jetpack</a> · <a href="https://developer.apple.com/documentation/widgetkit">WidgetKit</a><br>
-        <a href="https://riverpod.dev/">Riverpod</a>
+        <a href="https://reactnative.dev/"><img src="https://go-skill-icons.vercel.app/api/icons?i=reactnative&amp;theme=dark" width="48" height="48" alt="React Native" title="React Native"/></a>
+        <a href="https://expo.dev/"><img src="https://go-skill-icons.vercel.app/api/icons?i=expo&amp;theme=dark" width="48" height="48" alt="Expo" title="Expo"/></a>
+        <a href="https://capacitorjs.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=capacitor&amp;theme=dark" width="48" height="48" alt="Capacitor" title="Capacitor"/></a>
+        <a href="https://developer.android.com/jetpack"><img src="./assets/tech-stack/android-jetpack.svg" width="48" height="48" alt="Android Jetpack" title="Android Jetpack"/></a><br>
+        <a href="https://developer.apple.com/documentation/widgetkit"><img src="./assets/tech-stack/widgetkit.svg" width="48" height="48" alt="WidgetKit" title="WidgetKit"/></a>
+        <a href="https://riverpod.dev/"><img src="./assets/tech-stack/riverpod.png" width="48" height="48" alt="Riverpod" title="Riverpod"/></a>
       </td>
       <td align="center" valign="top">
         <a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch"/></a>
         <a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow"/></a>
         <a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn"/></a>
         <a href="https://opencv.org/"><img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV"/></a><br>
-        <a href="https://docs.ultralytics.com/">Ultralytics YOLO</a> · <a href="https://onnxruntime.ai/">ONNX Runtime</a> · <a href="https://ai.google.dev/edge/litert">LiteRT</a><br>
-        <a href="https://monai.io/">MONAI</a> · <a href="https://ai.google.dev/edge/mediapipe/solutions/guide">MediaPipe</a> · <a href="https://tesseract.projectnaptha.com/">Tesseract.js</a><br>
-        <a href="https://huggingface.co/">Hugging Face</a> · <a href="https://www.gradio.app/">Gradio</a> · <a href="https://platform.openai.com/docs/">OpenAI API</a><br>
-        <a href="https://numpy.org/">NumPy</a> · <a href="https://pandas.pydata.org/">pandas</a> · <a href="https://matplotlib.org/">Matplotlib</a> · <a href="https://jupyter.org/">Jupyter</a>
+        <a href="https://docs.ultralytics.com/"><img src="./assets/tech-stack/ultralytics-yolo.svg" width="48" height="48" alt="Ultralytics YOLO" title="Ultralytics YOLO"/></a>
+        <a href="https://onnxruntime.ai/"><img src="./assets/tech-stack/onnx-runtime.svg" width="48" height="48" alt="ONNX Runtime" title="ONNX Runtime"/></a>
+        <a href="https://ai.google.dev/edge/litert"><img src="./assets/tech-stack/litert.png" width="48" height="48" alt="LiteRT" title="LiteRT"/></a>
+        <a href="https://monai.io/"><img src="./assets/tech-stack/monai.png" width="48" height="48" alt="MONAI" title="MONAI"/></a><br>
+        <a href="https://ai.google.dev/edge/mediapipe/solutions/guide"><img src="./assets/tech-stack/mediapipe.svg" width="48" height="48" alt="MediaPipe" title="MediaPipe"/></a>
+        <a href="https://tesseract.projectnaptha.com/"><img src="./assets/tech-stack/tesseractjs.svg" width="48" height="48" alt="Tesseract.js" title="Tesseract.js"/></a>
+        <a href="https://huggingface.co/"><img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface&amp;theme=dark" width="48" height="48" alt="Hugging Face" title="Hugging Face"/></a>
+        <a href="https://www.gradio.app/"><img src="https://go-skill-icons.vercel.app/api/icons?i=gradio&amp;theme=dark" width="48" height="48" alt="Gradio" title="Gradio"/></a><br>
+        <a href="https://platform.openai.com/docs/"><img src="./assets/tech-stack/openai.svg" width="48" height="48" alt="OpenAI API" title="OpenAI API"/></a>
+        <a href="https://numpy.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=numpy&amp;theme=dark" width="48" height="48" alt="NumPy" title="NumPy"/></a>
+        <a href="https://pandas.pydata.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=dark" width="48" height="48" alt="pandas" title="pandas"/></a>
+        <a href="https://matplotlib.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib&amp;theme=dark" width="48" height="48" alt="Matplotlib" title="Matplotlib"/></a><br>
+        <a href="https://jupyter.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter&amp;theme=dark" width="48" height="48" alt="Jupyter" title="Jupyter"/></a>
       </td>
       <td align="center" valign="top">
-        <a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino"/></a><br>
-        <a href="https://www.espressif.com/en/products/socs/esp32">ESP32</a> · <a href="https://platformio.org/">PlatformIO</a> · <a href="https://www.freertos.org/">FreeRTOS</a><br>
-        <a href="https://mqtt.org/">MQTT</a> · <a href="https://www.bluetooth.com/learn-about-bluetooth/tech-overview/">Bluetooth LE</a> · <a href="https://blynk.io/">Blynk</a><br>
-        <a href="https://github.com/littlefs-project/littlefs">LittleFS</a>
+        <a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino"/></a>
+        <a href="https://www.espressif.com/en/products/socs/esp32"><img src="./assets/tech-stack/esp32.svg" width="48" height="48" alt="ESP32" title="ESP32"/></a>
+        <a href="https://platformio.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=platformio&amp;theme=dark" width="48" height="48" alt="PlatformIO" title="PlatformIO"/></a>
+        <a href="https://www.freertos.org/"><img src="./assets/tech-stack/freertos.svg" width="48" height="48" alt="FreeRTOS" title="FreeRTOS"/></a><br>
+        <a href="https://mqtt.org/"><img src="./assets/tech-stack/mqtt.svg" width="48" height="48" alt="MQTT" title="MQTT"/></a>
+        <a href="https://www.bluetooth.com/learn-about-bluetooth/tech-overview/"><img src="./assets/tech-stack/bluetooth-le.svg" width="48" height="48" alt="Bluetooth LE" title="Bluetooth LE"/></a>
+        <a href="https://blynk.io/"><img src="./assets/tech-stack/blynk.svg" width="48" height="48" alt="Blynk" title="Blynk"/></a>
+        <a href="https://github.com/littlefs-project/littlefs"><img src="./assets/tech-stack/littlefs.svg" width="48" height="48" alt="LittleFS" title="LittleFS"/></a>
       </td>
     </tr>
   </table>
+
+  </details>
 
   <h3>📊 Github Stats</h3>
   

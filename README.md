@@ -152,7 +152,7 @@
         <a href="https://tesseract.projectnaptha.com/"><img src="./assets/tech-stack/tesseractjs.svg" width="48" height="48" alt="Tesseract.js" title="Tesseract.js"/></a>
         <a href="https://huggingface.co/"><img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface&amp;theme=dark" width="48" height="48" alt="Hugging Face" title="Hugging Face"/></a>
         <a href="https://www.gradio.app/"><img src="https://go-skill-icons.vercel.app/api/icons?i=gradio&amp;theme=dark" width="48" height="48" alt="Gradio" title="Gradio"/></a><br>
-        <a href="https://platform.openai.com/docs/"><img src="./assets/tech-stack/openai.svg" width="48" height="48" alt="OpenAI API" title="OpenAI API"/></a>
+        <a href="https://platform.openai.com/docs/"><img src="./assets/tech-stack/openai-api.png" width="48" height="48" alt="OpenAI API" title="OpenAI API"/></a>
         <a href="https://numpy.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=numpy&amp;theme=dark" width="48" height="48" alt="NumPy" title="NumPy"/></a>
         <a href="https://pandas.pydata.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=dark" width="48" height="48" alt="pandas" title="pandas"/></a>
         <a href="https://matplotlib.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib&amp;theme=dark" width="48" height="48" alt="Matplotlib" title="Matplotlib"/></a><br>
